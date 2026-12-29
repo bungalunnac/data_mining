@@ -1,0 +1,35 @@
+atribut,kategori,jumlah,persen
+AgeCategory,18-24,19998,0.7
+AgeCategory,25-29,16312,0.8
+AgeCategory,30-34,17953,1.3
+AgeCategory,35-39,19526,1.5
+AgeCategory,40-44,19837,2.4
+AgeCategory,45-49,20518,3.6
+AgeCategory,50-54,23736,5.8
+AgeCategory,55-59,27610,8.0
+AgeCategory,60-64,31219,10.6
+AgeCategory,65-69,31670,12.9
+AgeCategory,70-74,29273,16.5
+AgeCategory,75-79,20713,19.4
+AgeCategory,80 or older,23352,23.2
+GenHealth,Poor,11286,34.1
+GenHealth,Fair,34659,20.4
+GenHealth,Good,91239,10.4
+GenHealth,Very good,104796,5.1
+GenHealth,Excellent,59737,2.5
+Diabetic,No,251796,6.9
+Diabetic,"No, borderline diabetes",6776,11.6
+Diabetic,Yes,40589,22.0
+Diabetic,Yes (during pregnancy),2556,4.2
+Smoking,No,174312,6.5
+Smoking,Yes,127405,12.5
+Sex,Female,159671,7.0
+Sex,Male,142046,11.3
+PhysicalActivity,No,71305,13.9
+PhysicalActivity,Yes,230412,7.5
+Stroke,No,289653,7.9
+Stroke,Yes,12064,36.4
+KidneyDisease,No,289941,8.2
+KidneyDisease,Yes,11776,29.3
+DiffWalking,No,257362,6.7
+DiffWalking,Yes,44355,22.6
