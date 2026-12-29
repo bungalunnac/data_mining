@@ -1,0 +1,25 @@
+model,skenario,metrik,dengan,tanpa,selisih
+KNN,S0 tanpa penanganan,recall,0.003,0.001,-0.002
+KNN,S0 tanpa penanganan,precision,0.545,0.857,0.312
+KNN,S0 tanpa penanganan,f1,0.007,0.002,-0.004
+KNN,S0 tanpa penanganan,pr_auc,0.319,0.299,-0.019
+KNN,S3 undersampling,recall,0.788,0.749,-0.039
+KNN,S3 undersampling,precision,0.211,0.205,-0.006
+KNN,S3 undersampling,f1,0.332,0.322,-0.011
+KNN,S3 undersampling,pr_auc,0.311,0.288,-0.022
+DT,S0 tanpa penanganan,recall,0.075,0.071,-0.004
+DT,S0 tanpa penanganan,precision,0.512,0.511,-0.001
+DT,S0 tanpa penanganan,f1,0.13,0.124,-0.006
+DT,S0 tanpa penanganan,pr_auc,0.323,0.307,-0.016
+DT,S3 undersampling,recall,0.799,0.806,0.007
+DT,S3 undersampling,precision,0.207,0.193,-0.014
+DT,S3 undersampling,f1,0.329,0.312,-0.017
+DT,S3 undersampling,pr_auc,0.308,0.289,-0.019
+NB,S0 tanpa penanganan,recall,0.417,0.377,-0.04
+NB,S0 tanpa penanganan,precision,0.312,0.329,0.017
+NB,S0 tanpa penanganan,f1,0.357,0.351,-0.005
+NB,S0 tanpa penanganan,pr_auc,0.315,0.306,-0.009
+NB,S3 undersampling,recall,0.696,0.69,-0.007
+NB,S3 undersampling,precision,0.228,0.219,-0.008
+NB,S3 undersampling,f1,0.343,0.333,-0.01
+NB,S3 undersampling,pr_auc,0.315,0.306,-0.009
