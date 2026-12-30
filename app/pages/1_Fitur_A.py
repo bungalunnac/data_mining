@@ -112,10 +112,10 @@ with tab_demo:
 
 with tab_eval:
     st.write("Model final: **LightGBM + undersampling**, dipilih untuk mengutamakan recall.")
-    uji = pd.read_csv(wajib("hasil_uji.csv"))
+    uji = pd.read_csv(cari("hasil_uji_balanced.csv") or wajib("hasil_uji.csv"))
     st.subheader("Data uji")
     st.dataframe(uji, hide_index=True)
-    m = st.selectbox("Bandingkan metrik", ["recall", "precision", "f1", "pr_auc", "roc_auc", "akurasi"])
+    m = st.selectbox("Bandingkan metrik", [c for c in ["recall", "precision", "f1", "pr_auc", "roc_auc", "balanced_acc", "akurasi"] if c in uji])
     st.plotly_chart(px.bar(uji, x="model", y=m, color="skenario", barmode="group"))
     gambar("kurva_roc_pr.png")
     gambar("confusion_matrix.png")
@@ -134,6 +134,18 @@ with tab_int:
 """)
     gambar("shap_beeswarm.png")
     gambar("shap_waterfall.png")
+
+    st.subheader("Perbandingan interpretabilitas")
+    st.markdown("**Decision Tree:** aturan if-then yang bisa dibaca langsung.")
+    gambar("dt_pohon.png")
+    if cari("dt_aturan.txt"):
+        with st.expander("Lihat aturan dalam bentuk teks"):
+            st.code(cari("dt_aturan.txt").read_text(), language=None)
+    st.markdown("**Naive Bayes:** rasio peluang tiap nilai atribut antara kelompok sakit dan tidak sakit.")
+    gambar("nb_rasio.png")
+    st.markdown("**KNN:** tidak punya model eksplisit, penjelasannya hanya per orang lewat tetangga terdekat.")
+    if cari("knn_contoh.txt"):
+        st.code(cari("knn_contoh.txt").read_text(), language=None)
 
 with tab_dok:
     st.markdown("""
