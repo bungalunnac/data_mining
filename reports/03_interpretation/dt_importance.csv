@@ -1,0 +1,27 @@
+fitur,importance
+AgeCategory,0.567144025777593
+GenHealth,0.2710906877364611
+Stroke,0.04638615347593123
+Sex_Female,0.03655853251481473
+Sex_Male,0.022523630006122623
+Diabetic_Yes,0.014471509233116667
+Smoking,0.009090305664347997
+BMI,0.008925119971943096
+DiffWalking,0.007798901381028908
+KidneyDisease,0.004067853032437827
+PhysicalHealth,0.0033840234551447156
+Asthma,0.001887945911232899
+Diabetic_No,0.0016773026158560665
+Race_White,0.0016217600098377138
+SleepTime,0.001216295460141524
+Race_Hispanic,0.0008814217827208508
+AlcoholDrinking,0.0008732693384926127
+MentalHealth,0.00040126263277643373
+Race_Asian,0.0
+Race_American Indian/Alaskan Native,0.0
+PhysicalActivity,0.0
+SkinCancer,0.0
+Race_Other,0.0
+Race_Black,0.0
+"Diabetic_No, borderline diabetes",0.0
+Diabetic_Yes (during pregnancy),0.0

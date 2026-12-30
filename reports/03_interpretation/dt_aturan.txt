@@ -1,0 +1,46 @@
+|--- AgeCategory <= 6.50
+|   |--- GenHealth <= 1.50
+|   |   |--- AgeCategory <= 3.50
+|   |   |   |--- DiffWalking <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- DiffWalking >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |--- AgeCategory >  3.50
+|   |   |   |--- Stroke <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Stroke >  0.50
+|   |   |   |   |--- truncated branch of depth 3
+|   |--- GenHealth >  1.50
+|   |   |--- Stroke <= 0.50
+|   |   |   |--- AgeCategory <= 4.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- AgeCategory >  4.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- Stroke >  0.50
+|   |   |   |--- Diabetic_No <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Diabetic_No >  0.50
+|   |   |   |   |--- truncated branch of depth 2
+|--- AgeCategory >  6.50
+|   |--- GenHealth <= 2.50
+|   |   |--- GenHealth <= 1.50
+|   |   |   |--- Stroke <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Stroke >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- GenHealth >  1.50
+|   |   |   |--- AgeCategory <= 8.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- AgeCategory >  8.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- GenHealth >  2.50
+|   |   |--- AgeCategory <= 9.50
+|   |   |   |--- Sex_Female <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Sex_Female >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- AgeCategory >  9.50
+|   |   |   |--- Sex_Male <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Sex_Male >  0.50
+|   |   |   |   |--- truncated branch of depth 5

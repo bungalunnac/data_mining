@@ -1,0 +1,18 @@
+BMI               43.85
+Smoking             Yes
+AlcoholDrinking      No
+Stroke               No
+PhysicalHealth     15.0
+MentalHealth        0.0
+DiffWalking          No
+Sex                Male
+AgeCategory       70-74
+Race              White
+Diabetic            Yes
+PhysicalActivity     No
+GenHealth          Fair
+SleepTime           9.0
+Asthma              Yes
+KidneyDisease       Yes
+SkinCancer           No
+Dari 301 tetangga terdekat, 254 sakit (84%), pada data latih yang sudah diseimbangkan.
